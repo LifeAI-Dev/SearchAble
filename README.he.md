@@ -10,10 +10,10 @@
 
 <p><a href="https://github.com/LifeAI-Dev/SearchAble/releases"><img src="https://img.shields.io/github/v/release/LifeAI-Dev/SearchAble?style=flat-square&labelColor=30363d&color=3b82f6&label=version" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3b82f6?style=flat-square&labelColor=30363d&color=3b82f6" alt="Windows: 10 | 11"> <img src="https://img.shields.io/badge/works-offline-3b82f6?style=flat-square&labelColor=30363d&color=3b82f6" alt="works: offline"> <img src="https://img.shields.io/badge/price-free%20for%20personal%20use-3b82f6?style=flat-square&labelColor=30363d&color=3b82f6" alt="price: free for personal use"></p>
 
-<a href="https://lifeai.ovh/searchable"><img src="assets/btn-website-he.png" height="54" alt="להורדה מהאתר"></a>&nbsp;&nbsp;
+<a href="https://lifeailabs.com/searchable"><img src="assets/btn-website-he.png" height="54" alt="להורדה מהאתר"></a>&nbsp;&nbsp;
 <a href="https://ko-fi.com/lifeai"><img src="assets/btn-support.png" height="54" alt="תמכו בנו ב-Ko-fi"></a>
 
-<a href="#לא-צריך-לזכור-את-שם-הקובץ-מספיק-לזכור-מה-היה-בו">יכולות</a> · <a href="#שלושה-צעדים-ומוצאים">מתחילים</a> · <a href="#דרישות-ופרטים-טכניים">דרישות</a> · <a href="#שאלות-נפוצות">שאלות נפוצות</a> · <a href="#משוב-ותמיכה">תמיכה</a>
+<a href="#לא-צריך-לזכור-את-שם-הקובץ-מספיק-לזכור-מה-היה-בו">יכולות</a> · <a href="#שלושה-צעדים-ומוצאים">מתחילים</a> · <a href="#דרישות-מערכת">דרישות</a> · <a href="#שאלות-נפוצות">שאלות נפוצות</a> · <a href="#משוב-ותמיכה">תמיכה</a>
 
 ‏<a href="README.md">English</a> · <b>עברית</b>
 
@@ -40,7 +40,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="assets/icons/type.svg" width="44" height="44" alt=""><br><b>לפי מילים</b><br>גם בתוך PDF, ‏Word ו-Excel, ובטקסט שבתוך תמונות.</td>
+<td width="33%" valign="top"><img src="assets/icons/type.svg" width="44" height="44" alt=""><br><b>לפי מילים</b><br>גם בתוך PDF, Word ו-Excel, ובטקסט שבתוך תמונות.</td>
 <td width="33%" valign="top"><img src="assets/icons/sparkles.svg" width="44" height="44" alt=""><br><b>לפי משמעות</b><br>מתארים במילים שלכם, גם בלי אף מילה מהקובץ.</td>
 <td width="33%" valign="top"><img src="assets/icons/mic.svg" width="44" height="44" alt=""><br><b>בתוך הקלטות וסרטונים</b><br>מגיע לרגע שבו זה נאמר.</td>
 </tr>
@@ -53,7 +53,7 @@
 
 ## שלושה צעדים, ומוצאים.
 
-מורידים את קובץ ההתקנה מ<a href="https://lifeai.ovh/searchable"><b>עמוד SearchAble באתר lifeai.ovh</b></a>. כשיוצאת גרסה חדשה, התוכנה מתעדכנת בעצמה.
+מורידים את קובץ ההתקנה מ<a href="https://lifeailabs.com/searchable"><b>עמוד SearchAble באתר lifeailabs.com</b></a>. כשיוצאת גרסה חדשה, התוכנה מתעדכנת בעצמה.
 
 <table>
 <tr>
@@ -65,18 +65,19 @@
 
 כל הגרסאות ומה השתנה בכל אחת: <a href="https://github.com/LifeAI-Dev/SearchAble/releases">Releases</a>.
 
-## דרישות ופרטים טכניים.
+## דרישות מערכת.
 
 <table>
-<tr><td width="28%"><b>מערכת הפעלה</b></td><td>Windows 10 (גרסה 1809) ומעלה, או Windows 11</td></tr>
-<tr><td width="28%"><b>כרטיס מסך</b></td><td>כל כרטיס עם Direct3D 12, כולל גרפיקה מובנית, או המעבד. התמלול מהיר במיוחד עם NVIDIA</td></tr>
-<tr><td width="28%"><b>מסמכים</b></td><td>PDF, DOCX, XLSX, PPTX, ODT, RTF, EML, TXT, MD, CSV, HTML, JSON וקבצי קוד</td></tr>
-<tr><td width="28%"><b>תמונות</b></td><td>JPG, PNG, WebP, HEIC, AVIF, GIF, BMP, TIFF, PSD</td></tr>
-<tr><td width="28%"><b>שמע ווידאו</b></td><td>שמע: MP3, M4A, WAV, FLAC, OGG, OPUS, WMA<br>וידאו: MP4, MOV, MKV, WebM, AVI, WMV</td></tr>
-<tr><td width="28%"><b>פתיחה מכל מקום</b></td><td>מקש קיצור גלובלי שאפשר לשנות (ברירת המחדל <span dir="ltr"><kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd></span>)</td></tr>
-<tr><td width="28%"><b>שפה</b></td><td>ממשק בעברית ובאנגלית, עם ערכה כהה ובהירה. תמלול בעברית ובשפות רבות נוספות</td></tr>
-<tr><td width="28%"><b>אינטרנט</b></td><td>נדרש רק בהגדרה הראשונה ולבדיקת עדכונים. החיפוש והתשובות עובדים בלי חיבור.</td></tr>
+<tr><th></th><th width="36%">מינימום<br><sub>חיפוש מהיר, צ'אט איטי</sub></th><th width="36%">מומלץ<br><sub>צ'אט שעונה תוך שניות</sub></th></tr>
+<tr><td width="28%"><b>מערכת הפעלה</b></td><td>Windows 10 (1809 ומעלה), 64 ביט</td><td>Windows 11, 64 ביט</td></tr>
+<tr><td width="28%"><b>מעבד</b></td><td>Intel Core i5 דור 8 או AMD Ryzen 5 2600</td><td>Intel Core i5 דור 12 או AMD Ryzen 5 5600</td></tr>
+<tr><td width="28%"><b>זיכרון</b></td><td>16GB RAM</td><td>16GB RAM</td></tr>
+<tr><td width="28%"><b>כרטיס מסך</b></td><td>כל כרטיס עם DirectX 12, גם גרפיקה מובנית</td><td>NVIDIA GeForce RTX 2060 (6GB)</td></tr>
+<tr><td width="28%"><b>אחסון</b></td><td>6GB פנויים</td><td>6GB פנויים</td></tr>
+<tr><td><b>מה לצפות</b></td><td>החיפוש מיידי. בלי כרטיס מסך, הצ'אט מתחיל לענות אחרי כחצי דקה.</td><td>הצ'אט מתחיל לענות תוך כ-10 שניות, וכותב מהר יותר משקוראים.</td></tr>
 </table>
+
+<sub>הזיכרון כולל גם את מה ש-Windows עצמו צורך. הנתונים נמדדו על התוכנה עצמה.</sub>
 
 ## שאלות נפוצות
 
@@ -105,6 +106,14 @@
 </details>
 
 <details>
+<summary><b>אפשר לסנן לפי סוג, תאריך או תיקייה מתוך החיפוש?</b></summary>
+<br>
+
+כן. כותבים את זה במשפט, למשל ״תמונות מ-2019״ או ״PDF מספטמבר בתיקיית הורדות״, והסוג, התאריך והתיקייה הופכים לשבבי סינון. אפשר לכבות את זה בהגדרות.
+
+</details>
+
+<details>
 <summary><b>יש תוכנה לחיפוש קבצים שעובדת בלי אינטרנט?</b></summary>
 <br>
 
@@ -129,10 +138,18 @@
 </details>
 
 <details>
+<summary><b>איך מוצאים קבצים כפולים?</b></summary>
+<br>
+
+בדף הבית של החיפוש מופיע ״כפילויות״, עם מספר העותקים המיותרים. בוחרים מה להשאיר, ומכל קובץ נשאר תמיד עותק אחד. רגע לפני המחיקה כל קובץ נבדק שוב.
+
+</details>
+
+<details>
 <summary><b>האם הקבצים שלי נשלחים לאינטרנט?</b></summary>
 <br>
 
-לא. הקבצים, האינדקס והשיחות נשמרים על המחשב, והבינה המלאכותית רצה עליו. הפרטים המלאים ב<a href="https://lifeai.ovh/privacy">מדיניות הפרטיות</a>.
+לא. הקבצים, האינדקס והשיחות נשמרים על המחשב, והבינה המלאכותית רצה עליו. הפרטים המלאים ב<a href="https://lifeailabs.com/privacy">מדיניות הפרטיות</a>.
 
 </details>
 
@@ -140,7 +157,7 @@
 <summary><b>צריך כרטיס מסך חזק?</b></summary>
 <br>
 
-לא. SearchAble מנצל כל כרטיס מסך עם Direct3D 12, גם גרפיקה מובנית, ובלי כרטיס כזה רץ על המעבד. עם כרטיס של NVIDIA התמלול מהיר במיוחד.
+לא. SearchAble מנצל כל כרטיס מסך עם Direct3D 12, גם גרפיקה מובנית, ובלי כרטיס כזה רץ על המעבד. החיפוש מהיר בכל מחשב, אבל בלי כרטיס מסך הצ'אט מתחיל לענות רק אחרי כחצי דקה. עם כרטיס של NVIDIA הצ'אט והתמלול מהירים במיוחד.
 
 </details>
 
@@ -154,7 +171,7 @@
 
 ## על המאגר הזה
 
-במאגר הזה מתפרסמים קובצי ההתקנה של SearchAble. כל גרסה מופיעה תחת <a href="https://github.com/LifeAI-Dev/SearchAble/releases">Releases</a> עם קובץ ההתקנה שלה, וכפתור ההורדה באתר <a href="https://lifeai.ovh/searchable">lifeai.ovh</a> מוביל תמיד לגרסה החדשה ביותר. קוד המקור של התוכנה לא נמצא כאן.
+במאגר הזה מתפרסמים קובצי ההתקנה של SearchAble. כל גרסה מופיעה תחת <a href="https://github.com/LifeAI-Dev/SearchAble/releases">Releases</a> עם קובץ ההתקנה שלה, וכפתור ההורדה באתר <a href="https://lifeailabs.com/searchable">lifeailabs.com</a> מוביל תמיד לגרסה החדשה ביותר. קוד המקור של התוכנה לא נמצא כאן.
 
 ## משוב ותמיכה
 
@@ -162,22 +179,22 @@
 <tr>
 <td width="33%" valign="top"><img src="assets/icons/alert.svg" width="44" height="44" alt=""><br><b>מצאתם תקלה?</b><br><a href="https://github.com/LifeAI-Dev/SearchAble/issues/new?template=bug_report.yml">פתחו דיווח על תקלה</a></td>
 <td width="33%" valign="top"><img src="assets/icons/sparkles.svg" width="44" height="44" alt=""><br><b>יש לכם רעיון?</b><br><a href="https://github.com/LifeAI-Dev/SearchAble/issues/new?template=feature_request.yml">הציעו יכולת חדשה</a></td>
-<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>כל דבר אחר</b><br>כתבו לנו: <a href="mailto:contact@lifeai.ovh">contact@lifeai.ovh</a></td>
+<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>כל דבר אחר</b><br>כתבו לנו: <a href="mailto:contact@lifeailabs.com">contact@lifeailabs.com</a></td>
 </tr>
 </table>
 
 ## רישיון
 
-‏SearchAble חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeai.ovh/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
+‏SearchAble חינמית לשימוש אישי שאינו מסחרי. לשימוש מסחרי, למשל בעסק או בארגון, <a href="https://lifeailabs.com/contact">פנו אלינו</a> לקבלת רישיון. התנאים המלאים מופיעים בהסכם הרישיון שמצורף לתוכנה.
 
-<a href="https://lifeai.ovh/terms">תנאי שימוש</a> · <a href="https://lifeai.ovh/privacy">מדיניות פרטיות</a>
+<a href="https://lifeailabs.com/terms">תנאי שימוש</a> · <a href="https://lifeailabs.com/privacy">מדיניות פרטיות</a>
 
 ## עוד מבית LifeAi
 
 <table>
-<tr><td width="64" align="center"><img src="assets/more/swift-speak.png" width="44" alt=""></td><td><b>Swift Speak</b><br>הקלדה קולית ל-Windows, גם בלי אינטרנט</td><td><a href="https://lifeai.ovh/swift-speak">לאתר</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/snap-translate.png" width="44" alt=""></td><td><b>Snap Translate</b><br>תרגום מסך ומסמכים ל-Windows</td><td><a href="https://lifeai.ovh/snap-translate">לאתר</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>יומן וסוכן קולי למורי נהיגה</td><td>בקרוב · <a href="https://lifeai.ovh/drivelog">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/swift-speak.png" width="44" alt=""></td><td><b>Swift Speak</b><br>הקלדה קולית ל-Windows, גם בלי אינטרנט</td><td><a href="https://lifeailabs.com/swift-speak">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/snap-translate.png" width="44" alt=""></td><td><b>Snap Translate</b><br>תרגום מסך ומסמכים ל-Windows</td><td><a href="https://lifeailabs.com/snap-translate">לאתר</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>יומן וסוכן קולי למורי נהיגה</td><td>בקרוב · <a href="https://lifeailabs.com/drivelog">לאתר</a></td></tr>
 </table>
 
 <br>
@@ -190,7 +207,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lifeai-dark.png"><img src="assets/lifeai-light.png" width="72" alt="LifeAi"></picture>
 
-<sub>נבנה על ידי <a href="https://lifeai.ovh/"><b>LifeAi</b></a> · מוצרי תוכנה ובינה מלאכותית</sub>
+<sub>נבנה על ידי <a href="https://lifeailabs.com/"><b>LifeAi</b></a> · מוצרי תוכנה ובינה מלאכותית</sub>
 
 </div>
 

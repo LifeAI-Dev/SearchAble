@@ -10,10 +10,10 @@ Local AI file search for Windows
 
 <p><a href="https://github.com/LifeAI-Dev/SearchAble/releases"><img src="https://img.shields.io/github/v/release/LifeAI-Dev/SearchAble?style=flat-square&labelColor=30363d&color=3b82f6&label=version" alt="version"></a> <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3b82f6?style=flat-square&labelColor=30363d&color=3b82f6" alt="Windows: 10 | 11"> <img src="https://img.shields.io/badge/works-offline-3b82f6?style=flat-square&labelColor=30363d&color=3b82f6" alt="works: offline"> <img src="https://img.shields.io/badge/price-free%20for%20personal%20use-3b82f6?style=flat-square&labelColor=30363d&color=3b82f6" alt="price: free for personal use"></p>
 
-<a href="https://lifeai.ovh/en/searchable"><img src="assets/btn-website-en.png" height="54" alt="Download from the website"></a>&nbsp;&nbsp;
+<a href="https://lifeailabs.com/en/searchable"><img src="assets/btn-website-en.png" height="54" alt="Download from the website"></a>&nbsp;&nbsp;
 <a href="https://ko-fi.com/lifeai"><img src="assets/btn-support.png" height="54" alt="Support us on Ko-fi"></a>
 
-<a href="#forget-the-file-name-remember-what-was-in-it">Features</a> · <a href="#three-steps-and-youre-finding">Get started</a> · <a href="#requirements-and-technical-details">Requirements</a> · <a href="#faq">FAQ</a> · <a href="#feedback-and-support">Support</a>
+<a href="#forget-the-file-name-remember-what-was-in-it">Features</a> · <a href="#three-steps-and-youre-finding">Get started</a> · <a href="#system-requirements">Requirements</a> · <a href="#faq">FAQ</a> · <a href="#feedback-and-support">Support</a>
 
 <b>English</b> · <a href="README.he.md">עברית</a>
 
@@ -21,15 +21,15 @@ Local AI file search for Windows
 
 <img src="assets/divider.svg" width="100%" height="5" alt="">
 
-File search for Windows that understands what you're looking for. Documents, photos, recordings and videos turn up by words or by meaning, and the search goes straight to the right line, picture or moment. It all runs on your PC, even offline.
+File search for Windows that understands what you’re looking for. Documents, photos, recordings and videos turn up by words or by meaning, and the search goes straight to the right line, picture or moment. It all runs on your PC, even offline.
 
 <div align="center">
 <table>
 <tr>
-<td align="center" valign="top" width="165"><h3>95</h3><b>File types</b><br><sub>documents, photos, audio and video</sub></td>
-<td align="center" valign="top" width="165"><h3>4</h3><b>Ways to search</b><br><sub>words, meaning, speech and picture</sub></td>
-<td align="center" valign="top" width="165"><h3>0.3 s</h3><b>Results in</b><br><sub>once you stop typing</sub></td>
-<td align="center" valign="top" width="165"><h3>100%</h3><b>Processed on your PC</b><br><sub>no servers, no cloud</sub></td>
+<td align="center" valign="top" width="165"><h3>95</h3><b>File types</b><br><sub>Documents, photos, audio and video</sub></td>
+<td align="center" valign="top" width="165"><h3>4</h3><b>Ways to search</b><br><sub>Words, meaning, speech and picture</sub></td>
+<td align="center" valign="top" width="165"><h3>0.3 s</h3><b>Results in</b><br><sub>Once you stop typing</sub></td>
+<td align="center" valign="top" width="165"><h3>100%</h3><b>Processed on your PC</b><br><sub>No servers, no cloud</sub></td>
 </tr>
 </table>
 </div>
@@ -49,9 +49,9 @@ File search for Windows that understands what you're looking for. Documents, pho
 </tr>
 </table>
 
-## Three steps, and you're finding.
+## Three steps, and you’re finding.
 
-Download the installer from the <a href="https://lifeai.ovh/en/searchable"><b>SearchAble page on lifeai.ovh</b></a>. When a new version comes out, the app updates itself.
+Download the installer from the <a href="https://lifeailabs.com/en/searchable"><b>SearchAble page on lifeailabs.com</b></a>. When a new version comes out, the app updates itself.
 
 <table>
 <tr>
@@ -63,18 +63,19 @@ Download the installer from the <a href="https://lifeai.ovh/en/searchable"><b>Se
 
 All versions and what changed in each: <a href="https://github.com/LifeAI-Dev/SearchAble/releases">Releases</a>.
 
-## Requirements and technical details.
+## System requirements.
 
 <table>
-<tr><td width="28%"><b>Operating system</b></td><td>Windows 10 (version 1809) or later, or Windows 11</td></tr>
-<tr><td width="28%"><b>Graphics card</b></td><td>Any card with Direct3D 12, built-in graphics included, or the processor. Transcription is fastest on NVIDIA</td></tr>
-<tr><td width="28%"><b>Documents</b></td><td>PDF, DOCX, XLSX, PPTX, ODT, RTF, EML, TXT, MD, CSV, HTML, JSON and code files</td></tr>
-<tr><td width="28%"><b>Images</b></td><td>JPG, PNG, WebP, HEIC, AVIF, GIF, BMP, TIFF, PSD</td></tr>
-<tr><td width="28%"><b>Audio and video</b></td><td>Audio: MP3, M4A, WAV, FLAC, OGG, OPUS, WMA<br>Video: MP4, MOV, MKV, WebM, AVI, WMV</td></tr>
-<tr><td width="28%"><b>Open from anywhere</b></td><td>A global shortcut you can change (default <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd>)</td></tr>
-<tr><td width="28%"><b>Language</b></td><td>Interface in Hebrew and English, dark and light themes. Transcription in Hebrew and many other languages</td></tr>
-<tr><td width="28%"><b>Internet</b></td><td>Needed only for the first setup and update checks. Search and answers work offline.</td></tr>
+<tr><th></th><th width="36%">Minimum<br><sub>Fast search, slow chat</sub></th><th width="36%">Recommended<br><sub>Chat answers in seconds</sub></th></tr>
+<tr><td width="28%"><b>Operating system</b></td><td>Windows 10 (1809 or later), 64-bit</td><td>Windows 11, 64-bit</td></tr>
+<tr><td width="28%"><b>Processor</b></td><td>Intel Core i5 8th gen or AMD Ryzen 5 2600</td><td>Intel Core i5 12th gen or AMD Ryzen 5 5600</td></tr>
+<tr><td width="28%"><b>Memory</b></td><td>16GB RAM</td><td>16GB RAM</td></tr>
+<tr><td width="28%"><b>Graphics card</b></td><td>Any card with DirectX 12, built-in graphics included</td><td>NVIDIA GeForce RTX 2060 (6GB)</td></tr>
+<tr><td width="28%"><b>Storage</b></td><td>6GB available space</td><td>6GB available space</td></tr>
+<tr><td><b>What to expect</b></td><td>Search is instant. Without a graphics card, chat starts answering after about half a minute.</td><td>Chat starts answering within about 10 seconds, and writes faster than you can read.</td></tr>
 </table>
+
+<sub>Memory includes what Windows itself uses. Measured on the app itself.</sub>
 
 ## FAQ
 
@@ -98,7 +99,15 @@ Choose your folders in SearchAble, and it reads the content of every file in the
 <summary><b>How is SearchAble different from Windows Search?</b></summary>
 <br>
 
-Windows Search mostly finds files by name and exact words. SearchAble also understands meaning: describe it in other words, and it finds the sentence in a document, what's in a photo or the moment in a recording.
+Windows Search mostly finds files by name and exact words. SearchAble also understands meaning: describe it in other words, and it finds the sentence in a document, what’s in a photo or the moment in a recording.
+
+</details>
+
+<details>
+<summary><b>Can I filter by type, date or folder right from the search?</b></summary>
+<br>
+
+Yes. Write it in the sentence, like “photos from 2019” or “PDF from September in Downloads”, and the type, the date and the folder turn into filter chips. You can turn this off in settings.
 
 </details>
 
@@ -114,7 +123,7 @@ Yes. In SearchAble the scanning, the search and the answers all run on your PC. 
 <summary><b>Can I search photos by description?</b></summary>
 <br>
 
-Yes. Type what's in the picture, like “dog playing in the snow”, and SearchAble finds the photos and marks what matched. You can also drop a picture on the window to find similar ones.
+Yes. Type what’s in the picture, like “dog playing in the snow”, and SearchAble finds the photos and marks what matched. You can also drop a picture on the window to find similar ones.
 
 </details>
 
@@ -127,10 +136,18 @@ Yes. With transcription on, recordings and videos are transcribed in the backgro
 </details>
 
 <details>
+<summary><b>How do I find duplicate files?</b></summary>
+<br>
+
+The search home screen shows “Duplicates”, with the number of extra copies. Choose what to keep, and one copy of every file always stays. Every file is checked again just before deleting.
+
+</details>
+
+<details>
 <summary><b>Are my files sent over the internet?</b></summary>
 <br>
 
-No. Your files, the index and your chats stay on your PC, and the AI runs on it. The full details are in the <a href="https://lifeai.ovh/en/privacy">privacy policy</a>.
+No. Your files, the index and your chats stay on your PC, and the AI runs on it. The full details are in the <a href="https://lifeailabs.com/en/privacy">privacy policy</a>.
 
 </details>
 
@@ -138,7 +155,7 @@ No. Your files, the index and your chats stay on your PC, and the AI runs on it.
 <summary><b>Do I need a powerful graphics card?</b></summary>
 <br>
 
-No. SearchAble uses any graphics card with Direct3D 12, built-in graphics included, and runs on the processor without one. With an NVIDIA card, transcription is especially fast.
+No. SearchAble uses any graphics card with Direct3D 12, built-in graphics included, and runs on the processor without one. Search is fast on any computer, but without a graphics card chat starts answering only after about half a minute. With an NVIDIA card, chat and transcription are especially fast.
 
 </details>
 
@@ -152,7 +169,7 @@ For now, SearchAble is available only for Windows 10 (version 1809 or later) and
 
 ## About this repository
 
-This repository is where the installers of SearchAble are published. Every version appears under <a href="https://github.com/LifeAI-Dev/SearchAble/releases">Releases</a> with its installer, and the download button on <a href="https://lifeai.ovh/en/searchable">lifeai.ovh</a> always leads to the newest one. The source code of the app is not hosted here.
+This repository is where the installers of SearchAble are published. Every version appears under <a href="https://github.com/LifeAI-Dev/SearchAble/releases">Releases</a> with its installer, and the download button on <a href="https://lifeailabs.com/en/searchable">lifeailabs.com</a> always leads to the newest one. The source code of the app is not hosted here.
 
 ## Feedback and support
 
@@ -160,22 +177,22 @@ This repository is where the installers of SearchAble are published. Every versi
 <tr>
 <td width="33%" valign="top"><img src="assets/icons/alert.svg" width="44" height="44" alt=""><br><b>Found a bug?</b><br><a href="https://github.com/LifeAI-Dev/SearchAble/issues/new?template=bug_report.yml">Open a bug report</a></td>
 <td width="33%" valign="top"><img src="assets/icons/sparkles.svg" width="44" height="44" alt=""><br><b>Have an idea?</b><br><a href="https://github.com/LifeAI-Dev/SearchAble/issues/new?template=feature_request.yml">Suggest a feature</a></td>
-<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>Anything else?</b><br>Write to <a href="mailto:contact@lifeai.ovh">contact@lifeai.ovh</a></td>
+<td width="33%" valign="top"><img src="assets/icons/mail.svg" width="44" height="44" alt=""><br><b>Anything else?</b><br>Write to <a href="mailto:contact@lifeailabs.com">contact@lifeailabs.com</a></td>
 </tr>
 </table>
 
 ## License
 
-SearchAble is free for personal, non-commercial use. For commercial use, for example in a business or an organization, <a href="https://lifeai.ovh/en/contact">contact us</a> for a license. The full terms are in the license agreement that comes with the software.
+SearchAble is free for personal, non-commercial use. For commercial use, for example in a business or an organization, <a href="https://lifeailabs.com/en/contact">contact us</a> for a license. The full terms are in the license agreement that comes with the software.
 
-<a href="https://lifeai.ovh/en/terms">Terms of use</a> · <a href="https://lifeai.ovh/en/privacy">Privacy policy</a>
+<a href="https://lifeailabs.com/en/terms">Terms of use</a> · <a href="https://lifeailabs.com/en/privacy">Privacy policy</a>
 
 ## More from LifeAi
 
 <table>
-<tr><td width="64" align="center"><img src="assets/more/swift-speak.png" width="44" alt=""></td><td><b>Swift Speak</b><br>Voice typing for Windows, even offline</td><td><a href="https://lifeai.ovh/en/swift-speak">Website</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/snap-translate.png" width="44" alt=""></td><td><b>Snap Translate</b><br>Screen translator for Windows</td><td><a href="https://lifeai.ovh/en/snap-translate">Website</a></td></tr>
-<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>Calendar and voice agent for driving instructors</td><td>Coming soon · <a href="https://lifeai.ovh/en/drivelog">Website</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/swift-speak.png" width="44" alt=""></td><td><b>Swift Speak</b><br>Voice typing for Windows, even offline</td><td><a href="https://lifeailabs.com/en/swift-speak">Website</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/snap-translate.png" width="44" alt=""></td><td><b>Snap Translate</b><br>Screen translator for Windows</td><td><a href="https://lifeailabs.com/en/snap-translate">Website</a></td></tr>
+<tr><td width="64" align="center"><img src="assets/more/drivelog.png" width="44" alt=""></td><td><b>DriveLog</b><br>Calendar and voice agent for driving instructors</td><td>Coming soon · <a href="https://lifeailabs.com/en/drivelog">Website</a></td></tr>
 </table>
 
 <br>
@@ -188,6 +205,6 @@ SearchAble is free for personal, non-commercial use. For commercial use, for exa
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lifeai-dark.png"><img src="assets/lifeai-light.png" width="72" alt="LifeAi"></picture>
 
-<sub>Made by <a href="https://lifeai.ovh/en/"><b>LifeAi</b></a> · AI-powered software products</sub>
+<sub>Made by <a href="https://lifeailabs.com/en/"><b>LifeAi</b></a> · AI-powered software products</sub>
 
 </div>
