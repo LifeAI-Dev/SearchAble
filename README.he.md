@@ -169,6 +169,14 @@
 
 </details>
 
+<details>
+<summary><b>אני גולש דרך נטפרי וההורדה נכשלת. מה עושים?</b></summary>
+<br>
+
+צריך לעדכן את תעודת האבטחה של נטפרי ולסמן בהגדרות הסינון את האפשרות "השתמש רק בתעודה חדשה". ההוראות המלאות, עם תמונה, נמצאות ב<a href="docs/netfree.md">מדריך למשתמשי נטפרי</a>.
+
+</details>
+
 ## על המאגר הזה
 
 במאגר הזה מתפרסמים קובצי ההתקנה של SearchAble. כל גרסה מופיעה תחת <a href="https://github.com/LifeAI-Dev/SearchAble/releases">Releases</a> עם קובץ ההתקנה שלה, וכפתור ההורדה באתר <a href="https://lifeailabs.com/searchable">lifeailabs.com</a> מוביל תמיד לגרסה החדשה ביותר. קוד המקור של התוכנה לא נמצא כאן.
